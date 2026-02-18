@@ -1,39 +1,21 @@
-Casovac project
+Časovač
 ===========================
 
 Účel/Zadání/Funkce
 -----------------------
 
-* parní mlátička s elektronickým vstřikováním
-    * pára
-    * píst
-    * mikroprocesor
+Pomocí timeru (časovače) TIM3  rozblikám LED6, LED1 bliká pomocí funkce milis.
 
 
-Schéma zapojení
------------------------
-
-![schéma zapojení](./docs/schema.png)
 
 Popis funkce
 -----------------------
 
-1. ono se to
-2. samo se to
-
-ToDo
------------------------
-
-* ještě chybí tamto
+1. Nastavíme prescaler do kolika bude počítat,tím si určíme časový interval
+2. Když je pak counter na nule, nastane událost update (TIM3_IT_UPDATE) a vznikne přerušení 
+3. Následně program skočí do rutiny přerušení (stm8_it.c)
+4. Aby to z rutiny přerušení šlo zpět, musíme vymazat vlajku update
 
 Zhodnocení
 -----------------------
-
-Na tomto projektu jsem se naučíl jedno a druhé a došlo mi jak funguje třetí.
-Zlepšil jsem se v tamtom.
-
-Svou práci bych ohodnotil chvalitebně, protože jsem nepracoval úplně samostatně,
-ale vše jsem implementoval a prozkoumal.
-
-Svou práci bych ohodnotil výborně. Nepracoval jsem sice samostatně,
-ale nakonec jsem hotový projekt smazal a vytvořil ho celý znovu sám.
+Pochopil jsem to tak částečně, většinu chápu ale některé věci mi nejsou zcela jasné.
